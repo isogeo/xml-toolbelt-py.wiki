@@ -1,1 +1,3 @@
-Welcome to the isogeo-xml-toolbelt wiki!
+# Isogeo XML Toolbelt - Developer wiki
+
+Ce wiki est destiné aux développeurs Isogeo.
