@@ -16,7 +16,7 @@ Dans un terminal :
 pipenv install --dev
 ```
 
-## En cas de problème avec Pipenv
+## En cas de problème avec Pipenv (Léo)
 
 * Création de l'environnement virtuel via virtualenv : 
 
@@ -29,5 +29,6 @@ python -m venv .virtualenv
 
 ```powershell
 pip install -r requirements.txt
+pip install -r requirements_dev.txt
 ```
 
