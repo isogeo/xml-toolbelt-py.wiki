@@ -16,7 +16,7 @@ Dans un terminal :
 pipenv install --dev
 ```
 
-## En cas de problème avec Pipenv (Léo)
+## En cas de problème avec Pipenv
 
 * Création de l'environnement virtuel via virtualenv : 
 
